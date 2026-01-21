@@ -1,2 +1,2 @@
-# UserManagementAPI_Dhananjaya
+# UserManagementAPI
 UserManagementAPI
